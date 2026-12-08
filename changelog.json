@@ -1,0 +1,81 @@
+{
+  "releases": [
+    {
+      "version": "1.00.26",
+      "date": "2026-12-07",
+      "items": [
+        {
+          "type": "new",
+          "title": "Databases",
+          "body": "Build your own databases: table, board, list, calendar, timeline, chart, gallery, feed and form views, with relations, rollups, formulas, sub-items, page templates, automations and reminders on dates. Put one inside a page or keep it on its own. They sync with the phone app."
+        },
+        {
+          "type": "new",
+          "title": "Smart views",
+          "body": "Save a search across every page, by tag and date, and open it like a list."
+        },
+        {
+          "type": "new",
+          "title": "Covers, icons and columns",
+          "body": "Give a page a cover (a colour or your own photo) and an icon, and set text side by side in columns."
+        },
+        {
+          "type": "new",
+          "title": "Trash",
+          "body": "Deleted pages go to Trash, at the bottom of the sidebar. Bring one back, or delete it for good."
+        },
+        {
+          "type": "new",
+          "title": "Connect your AI",
+          "body": "Settings → AI apps can let an AI app on this computer, such as Claude, find, read and write your pages. It is off until you turn it on."
+        },
+        {
+          "type": "new",
+          "title": "Ask Claude",
+          "body": "Ask Claude about your notes inside NorthClover, using your own Claude key (Settings → AI apps)."
+        },
+        {
+          "type": "improved",
+          "title": "Pages save as you write",
+          "body": "Page view saves on its own, and a blank page you leave is not kept."
+        },
+        {
+          "type": "fixed",
+          "title": "To-dos",
+          "body": "Ticking a to-do no longer moves your cursor, and clicking a to-do's words no longer ticks it."
+        }
+      ]
+    },
+    {
+      "version": "1.00.25",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "new",
+          "title": "Moving to a new Mac",
+          "body": "Settings → New computer walks you through both ends of a move: pack your notes into one file, have your recovery code ready, and move your key. On the new Mac, open the file, type the code and your key, and carry on where you left off."
+        },
+        {
+          "type": "new",
+          "title": "Move my key",
+          "body": "Your key works on one computer at a time. Move my key frees it on this Mac so you can type the same key on the new one, and shows when you moved it. Changed your mind? Use my key here again."
+        },
+        {
+          "type": "improved",
+          "title": "Your notes stay open when a trial or plan ends",
+          "body": "Instead of locking you out, NorthClover opens view-only: you can still read, search, export and delete everything you wrote. Adding or changing things needs a key, and a bar at the bottom says so."
+        },
+        {
+          "type": "improved",
+          "title": "It tells you why",
+          "body": "The activation screen and the view-only bar now say what happened: the trial is over, your plan ended (and when), a refund, or a check that's overdue, with a Check again button."
+        },
+        {
+          "type": "improved",
+          "title": "Clearer key messages",
+          "body": "If a key isn't accepted, you see the reason in plain words, plus a short code to share with support."
+        }
+      ]
+    }
+  ]
+}
